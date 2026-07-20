@@ -32,12 +32,6 @@ Intent-aware fusion produced consistent gains for the dense-retrieval family, wi
 
 `Python` · `PyTerrier` · `SentenceTransformers` · `FAISS` · `E5` · `Cross-Encoder` · `Qwen` · `pandas`
 
-## Notebook
-
-[View the notebook](./Financial_Question_Answering_Project_%282%29_%284%29.ipynb)
-
-[Open in Google Colab](https://colab.research.google.com/github/YOUR_USERNAME/YOUR_REPOSITORY/blob/main/NLP_InformationRetrieval_Projects/financial-question-answering/Financial_Question_Answering_Project_%282%29_%284%29.ipynb)
-
 ## Data
 
 The notebook downloads the BEIR FiQA test collection through PyTerrier:
@@ -45,5 +39,3 @@ The notebook downloads the BEIR FiQA test collection through PyTerrier:
 - 57,638 documents
 - 648 queries
 - 1,706 relevance judgments
-
-Replace `YOUR_USERNAME` and `YOUR_REPOSITORY` in the Colab link after publishing the repository.
