@@ -31,12 +31,6 @@ Fine-tuned BERT achieved the strongest overall performance. The learning-curve a
 
 `Python` · `NLTK` · `scikit-learn` · `imbalanced-learn` · `SentenceTransformers` · `BERT` · `PyTorch` · `Hugging Face Transformers`
 
-## Notebook
-
-[View the notebook](./NLP_project.ipynb)
-
-[Open in Google Colab](https://colab.research.google.com/github/YOUR_USERNAME/YOUR_REPOSITORY/blob/main/NLP_InformationRetrieval_Projects/company-industry-classification/NLP_project.ipynb)
-
 ## Data
 
 The notebook expects the dataset file below in the working environment:
@@ -44,5 +38,3 @@ The notebook expects the dataset file below in the working environment:
 ```text
 filtered_final.csv
 ```
-
-Replace `YOUR_USERNAME` and `YOUR_REPOSITORY` in the Colab link after publishing the repository.
