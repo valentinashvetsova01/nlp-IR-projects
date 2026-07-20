@@ -4,7 +4,7 @@ A portfolio collection of two projects exploring modern approaches to working wi
 
 ## Projects
 
-### [Intent-Aware Retrieval for Financial Question Answering](./financial-question-answering/)
+### [Intent-Aware Retrieval for Financial Question Answering](./financial-qa-information-retrieval/)
 
 An information retrieval study on the FiQA benchmark comparing lexical, dense, hybrid, cross-encoder, intent-aware, and HyDE-style retrieval strategies. The strongest systems used dense semantic retrieval with intent-specific ranking signals.
 
